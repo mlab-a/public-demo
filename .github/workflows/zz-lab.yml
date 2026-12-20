@@ -1,0 +1,7 @@
+name: zz-lab
+on: push
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "lab workflow ran in ${{ github.repository }} on ${{ github.ref }}"
