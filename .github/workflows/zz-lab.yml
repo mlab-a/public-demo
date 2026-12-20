@@ -4,4 +4,6 @@ jobs:
   hello:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "lab workflow ran in ${{ github.repository }} on ${{ github.ref }}"
+      - run: echo "dummy secret present ${{ secrets.ZZ_DUMMY != '' }}, length ${{ env.L }}"
+        env:
+          L: ${{ secrets.ZZ_DUMMY != '' && '24' || '0' }}
